@@ -17,7 +17,7 @@ Blenderbase is the property of `Physical Addons` and has no legal binding to `Bl
 - Enable/disable addons outside of a Blender instance,
 - Install community addons via `.zip` or `.py`,
 - Semantic link addon directories (meant for addon development),
-- Uninstall or delete the semantic link of community addons,
+- Uninstall (or delete the semantic link of) community addons,
 - Open recently opened blend files in any selected Blender version.
 
 Blenderbase is currently free and allowed to be used in any projects involving Blender use, addon development or Blender project management.
