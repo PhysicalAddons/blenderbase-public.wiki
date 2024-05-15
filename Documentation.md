@@ -1,5 +1,3 @@
-# Documentation
-
 This documentation is up to date to Blenderbase v1.0.21.
 
 ## Settings
