@@ -4,7 +4,7 @@ Blenderbase is a utility app for Blender 3D (supporting versions 3.1.0+) that ma
 
 It was inspired by similar apps, such as `Blender launcher` and owes its success to all forerunners, who, like Blenderbase, tried to improve the user experience for Blender.
 
-Blenderbase is the property of `Physical Addons` and has no legal binding to `Blender Foundation`, unless further specified. All Blender Foundation resources are used in good faith and with the utmost care, so as to not slow down, damage or misuse `Blender Foundation` online resources, those being the official and mirror download pages, hosting the `Stable`, `LTS`, `Daily` and `Patched` Blender version releases.  
+Blenderbase is the property of `Physical Addons` and has no legal binding to `Blender Foundation`, unless further specified. All Blender Foundation resources are used in good faith and with the utmost care, so as to not slow down, damage or misuse `Blender Foundation` online resources, those being the official and mirror download pages, hosting the `Stable`, `LTS`, `Daily` and `Patched` Blender version releases. Currently there exists no formal agreement between `Physical Addons` and `Blender Foundation` regarding the use of their online resources.
 
 ## As of `v1.0.21`, Blenderbase can:
 - Run on Windows 10/11 (x64),
