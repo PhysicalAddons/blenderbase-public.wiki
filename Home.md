@@ -8,6 +8,8 @@ Blenderbase is the property of `Physical Addons` and has no legal binding to `Bl
 
 Currently there exists no formal agreement between `Physical Addons` and `Blender Foundation` regarding the use of their online resources.
 
+Blenderbase was built using the Tauri framework, and its backend is written in Rust. Its frontend is written using ReactJS. For specialized tasks inside of a Blender instance, Python and BPY is used.
+
 ## As of `v1.0.21`, Blenderbase can:
 - Run on Windows 10/11 (x64),
 - Manage up to `3` modifiable Blender parent installation directories,
@@ -22,4 +24,4 @@ Currently there exists no formal agreement between `Physical Addons` and `Blende
 - Uninstall (or delete the semantic link of) community addons,
 - Open recently opened blend files in any selected Blender version.
 
-Blenderbase is currently free and allowed to be used in any projects involving Blender use, addon development or Blender project management.
+Blenderbase is currently free (closed source) and allowed to be used in any projects involving Blender use, addon development or Blender project management, weather for hobby, educational or commercial reasons.
