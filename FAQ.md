@@ -1,5 +1,3 @@
-# Frequently asked questions
-
 ## "Why don't i see any Blender versions?"
 - There can be many reasons for this, but the main one might be that:
   a. You havent selected any Blender installation parent directories in the settings tab, which could have Blender versions installed in them OR the selected Blender versions are covered by restrictive permissions (such as READ-ONLY, NOT WRITEABLE or simply do not existt).
