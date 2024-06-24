@@ -1,3 +1,6 @@
+## "Where do i best contact the developers for support or feature request?"
+- Please join our [Discord](https://discord.com/invite/4pseCn9pys) and post your message in any of the `blenderbase` related channels, or go to our [Website](https://www.physicaladdons.com/psa/) and see the contacts list.
+
 ## "Why don't i see any Blender versions?"
 - There can be many reasons for this, but the main one might be that:
   a. You havent selected any Blender installation parent directories in the settings tab, which could have Blender versions installed in them OR the selected Blender versions are covered by restrictive permissions (such as READ-ONLY, NOT WRITEABLE or simply do not existt).
