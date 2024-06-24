@@ -41,3 +41,6 @@
 
 ## "Why does addon installation take a while to finish?"
 - This is because the data for the effected Blender versions is already being refreshed. This can be improved and bypassed in the code, it just hasn't been implemented yet due to time constraints. The improved code would only register the data for 1 of the effected Blender versions, and then use its registered data to update the rest of the Blender versions data. 
+
+## "Why, when opening a Blender instance on Windows, the taskbar icon is blank?"
+- This is common and most likely related to how the OS handles opening programs. This should not pose any issues to using Blender nor indicates any issues with that specific Blender version.
