@@ -1,4 +1,4 @@
-## Contacting Developers for Support or Feature Requests
+## Where can I contact Developers for Support or Feature Requests?
 - Join our [Discord](https://discord.com/invite/4pseCn9pys) and post your message in any of the `blenderbase` related channels, or visit our [Website](https://www.physicaladdons.com/psa/) and see the contacts list.
 
 ## Why Don't I See Any Blender Versions?
