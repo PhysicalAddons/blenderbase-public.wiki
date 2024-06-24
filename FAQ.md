@@ -1,49 +1,45 @@
-## "Where do i best contact the developers for support or feature request?"
-- Please join our [Discord](https://discord.com/invite/4pseCn9pys) and post your message in any of the `blenderbase` related channels, or go to our [Website](https://www.physicaladdons.com/psa/) and see the contacts list.
+## Contacting Developers for Support or Feature Requests
+- Join our [Discord](https://discord.com/invite/4pseCn9pys) and post your message in any of the `blenderbase` related channels, or visit our [Website](https://www.physicaladdons.com/psa/) and see the contacts list.
 
-## "Why don't i see any Blender versions?"
-- There can be many reasons for this, but the main one might be that:
-  a. You havent selected any Blender installation parent directories in the settings tab, which could have Blender versions installed in them OR the selected Blender versions are covered by restrictive permissions (such as READ-ONLY, NOT WRITEABLE or simply do not existt).
-  b. These directories are correct and valid by the Blenderbase standards, but do not contain any installed Blender version, that being, a Blender versions source file directory, that contains the `blender-launcher.exe` and `blender.exe` executables.
-  
-  If either of the two points arennt applicable, you can try refreshing the database and seeing, 
+## Why Don't I See Any Blender Versions?
+- There can be several reasons for this:
+  - You haven't selected any Blender installation parent directories in the settings tab that could contain Blender versions, or the selected directories are restricted (READ-ONLY, NOT WRITEABLE, or non-existent).
+  - The directories are correct but do not contain any installed Blender versions, i.e., directories with `blender-launcher.exe` and `blender.exe` executables.
 
+If neither point applies, try refreshing the database and checking again.
 
-## "Why does the database refreshing/registration take so long?"
-- Blenderbase database is created by scraping for the file system (for recently used .blend files) and scraping the data held by a Blender executable (using Python code and the BPY to scrape the Blender versions metadata or the metadata of its addons). When refreshing the database, both tasks are performed, with the scraping of Blender data being the slowest, due it requiring running the specific Blender version in the background. This combined with the algorithm used since v1.0.27 takes O(n) time complexity, where n is the amount of locally installed Blender versions located in the Blender installation parent directories selected in the Settings tab. You should ideally only refresh the database if the data you were shown was:
-  a. incomplete or corrupted
-  b. not correct based on the versions you have currently installed
-  c. have launched and used Blender outside of Blenderbase, meaning that the database currently does't have the most up to date data regarding the Blender versions.
+## Why Does Database Refreshing/Registration Take So Long?
+- The Blenderbase database is created by scraping the file system (for recently used .blend files) and scraping data from Blender executables (using Python code and BPY to scrape Blender version metadata and add-on metadata). When refreshing the database, both tasks are performed. Scraping Blender data is the slowest, as it requires running the specific Blender version in the background. The algorithm used since v1.0.27 takes O(n) time complexity, where n is the number of locally installed Blender versions. Refresh the database if:
+  - The data shown is incomplete or corrupted.
+  - The data is incorrect based on the currently installed versions.
+  - You have used Blender outside of Blenderbase, meaning the database may not have the most up-to-date data.
 
-  The functionalities in Blenderbase depend of this data registration, since its the only way to access complete data about the Blender versions, their addons and their `enable` value, that signifies, if an addon is enabled or not.
+## Why Can't I Delete Official Add-ons?
+- We do not support or allow the deletion of official add-ons since they come prepackaged with specific Blender versions. This policy might change for portable Blender versions, but it isn't a highly requested feature.
 
-## "Why can't i delete any official addons?"
-- We do not support or allow the deletion of official addons, since they come prepackaged with the specific Blender verision. This could change in regard to portable Blender versions, but isn't a highly requested feature.
+## Why Do I Get a User Access Control Notification When Uninstalling an .msi Installed Blender Version?
+- Yes! When uninstalling an .msi installed Blender version, we access the OS registry to retrieve the Blender version's installer wizard or installation setup window. You can cancel, repair, or remove the Blender version, and Blenderbase will reflect the changes.
 
-## "When uninstalling an .msi installed Blender version, im prompted with this User Access Control notification? Is this normal?"
-- Yes! When uninstalling an .msi installed Blender version, we access the OS registry to retrieve the Blender versions installer wizard or installation setup window, that should look like this:.
-  You can either cancel, repair or remove the Blender versions, and that action will be executed and the Blenderbase data will relfect the changes.
+## Why Did a .blend File Fail to Open or Crash When Launched from Blender Series `x.y` in Blender Version `z.m.n`?
+- Blender versions and .blend files do not always work together, especially if the .blend file was created in a version far removed from the version in which you want to launch it. This can lead to incompatibility and crashing. Blenderbase does not check this itself and relies on Blender executables to discern compatibility.
 
-## "Why when i launched .blend file from Blender series `x.y` in Blender version `z.m.n` it failed to open or crashed?"
-- Blender versions and .blend files do not always work together, if a .blend file was created in a versions that is far removed from the version, in which you want to launch the .blend file, which can lead to incompatibility and the Blender instance crashing. Blnderbase does not check this itself, and relies on Blender executable decerning this for themselves.
+## Why Is My Database Reset After Updating Blenderbase Versions?
+- Currently, the database is reset whenever Blenderbase is updated because we can't predict when the database structure will change. The database is simple, so it's deleted when installing a new Blenderbase version. This might change as the database solution is refined.
 
-## "Why, when i update Blenderbase versions, my database gets reset?"
-- Currently the database will be reset whenever Blenderbase is updated, since we can't predict when the database will be changed and its structure modified. Since the database is rather simple, it was decided to simply delete it when choosing to install a new version for Blenderbase. This might change, when the database solution get more refined.
+## Why Didn't My Blender Download Finish?
+- Several reasons could cause this:
+  - A bug in the dependencies used to facilitate the download of Blender versions (please contact the development team immediately).
+  - The endpoints from which the Blender version is being downloaded might have been deleted during your download, likely freezing the download.
+  - The Blender Foundation online download resources might be experiencing heavy traffic or could be down, leading to no download.
 
-## "Why didn't my Blender download finish?"
-- There can be many reasons for this:
-  a. There might be a bug in the used dependencies that facilitate the download of Blender versions (please contact the development team immediately)
-  b. The endpoints from which the Blender version is being downloaded from mightve gotten deleted during your download, which will most likely freeze the download in place.
-  c. The Blender Foundation online download resources might be experiences heavy traffic or could be down, leading to no download.
+## Why Do I Have to Run Blenderbase as Admin to Create a Symbolic Link?
+- Symbolic link creation is only allowed for admin users. To create one, you need to run Blenderbase as an admin or create it yourself via PowerShell or CMD scripts. Blenderbase will recognize it.
 
-## "Why do i have to run Blenderbase `as admin` to create a sementic link?"
-- This is beccause sementic link creation is only allowed for admin users. To create one, you will have to run Blenderbase as an admin, or choose to create it yourself via PowerShell or CMD scripts - this will be also recognized by Blenderbase.
+## Why Don't I See Any Community Add-ons in the Add-on Table?
+- You likely do not have any community add-ons installed. Try installing them via the add-on table, and see if they appear.
 
-## "Why don't i see any Community addons in the addon table?"
-- You most likely do not have any community addons installed. Try installing them via the addon table, and see if they appear.
+## Why Does Add-on Installation Take a While to Finish?
+- This is because the data for the affected Blender versions is already being refreshed. This can be improved and bypassed in the code but hasn't been implemented yet due to time constraints. Improved code would register the data for one of the affected Blender versions, then use its registered data to update the rest of the Blender versions.
 
-## "Why does addon installation take a while to finish?"
-- This is because the data for the effected Blender versions is already being refreshed. This can be improved and bypassed in the code, it just hasn't been implemented yet due to time constraints. The improved code would only register the data for 1 of the effected Blender versions, and then use its registered data to update the rest of the Blender versions data. 
-
-## "Why, when opening a Blender instance on Windows, the taskbar icon is blank?"
-- This is common and most likely related to how the OS handles opening programs. This should not pose any issues to using Blender nor indicates any issues with that specific Blender version.
+## Why Is the Taskbar Icon Blank When Opening a Blender Instance on Windows?
+- This is common and most likely related to how the OS handles opening programs. It should not pose any issues for using Blender or indicate any issues with that specific Blender version.
