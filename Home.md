@@ -34,11 +34,11 @@ This database stores data, such as:
 
 `Blenderbase` is the property of `Physical Addons` and has no legal binding to `Blender Foundation`, unless further specified. Currently there exists no formal agreement between `Physical Addons` and `Blender Foundation` regarding the use of their online resources, but all `Blender Foundation` resources are used in good faith and with the utmost care, so as to not strain, slow down or misuse `Blender Foundation` online resources, those being the `official` and `mirror` download pages, hosting the `Stable`, `LTS`, `Daily` and `Patch` Blender version releases.
 
-As of v1.0.27, Blenderbase scrapes downloadable portable Blender versions from:
+Since v1.0.28, Blenderbase scrapes downloadable portable Blender versions from:
 - https://ftp.nluug.nl/pub/graphics/blender/release/
 - https://builder.blender.org/download/daily/
 - https://builder.blender.org/download/patch/
 
-**Note:** **_There are plans to allow users to choose from any one of the publically accesible mirror websites or their own mirror websites (link), to better suit their own geographical region. The EU mirror was chosen to currently be the only LTS and Stable version source, because the apps developers are based in the EU region. There are also plans to create our own endpoints, that would decrease the impact on Blender Foundation online resources even more._**
+**Note:** **_The EU mirror was chosen to currently be the only LTS and Stable version source, because the apps developers are based in the EU region._**
 
 Blenderbase is currently free (closed source) and is allowed to be used in any projects involving Blender use, addon development or Blender project management wheter for hobby, educational or commercial reasons. If there ever were to be a paid Blenderbase version (Enterprise), it will exist alongside a free and open source (Community) version. 
