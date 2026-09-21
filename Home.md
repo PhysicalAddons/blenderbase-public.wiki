@@ -12,11 +12,11 @@ The name comes from `Blender` + `database`: the app keeps a local SQLite databas
 
 ## The window
 
-- **Left column, Blender**: every installed Blender version, with the **Install Blender** band above the list. See [5. Installed Blender Tab](5.-Installed-Blender-Tab) and [7. Downloadable Blender Tab](7.-Downloadable-Blender-Tab).
-- **Middle column**: the addons of the selected version, or one of the views that take its place: Install Blender, Settings, Sync, What to share and Restore setup. See [4. Add‐ons Tab](4.-Add‐ons-Tab), [3. Settings Tab](3.-Settings-Tab) and [10. Sync](10.-Sync).
-- **Right column, Recent Files**: the `.blend` files recently opened in each Blender version, shown or hidden with the **Recent Files** block. See [8. Recent Files Panel](8.-Recent-Files-Panel).
+- **Left column, Blender**: every installed Blender version, with the **Install Blender** band above the list. See [5. Installed Blender Tab](05.-Installed-Blender-Tab) and [7. Downloadable Blender Tab](07.-Downloadable-Blender-Tab).
+- **Middle column**: the addons of the selected version, or one of the views that take its place: Install Blender, Settings, Sync, What to share and Restore setup. See [4. Add‐ons Tab](04.-Add‐ons-Tab), [3. Settings Tab](03.-Settings-Tab) and [10. Sync](10.-Sync).
+- **Right column, Recent Files**: the `.blend` files recently opened in each Blender version, shown or hidden with the **Recent Files** block. See [8. Recent Files Panel](08.-Recent-Files-Panel).
 - **Title bar**: Home, Sync (arrows), Settings (gear) and the Discord community.
-- **Launcher bar** at the bottom: the status line on the left and the **Launch** button for the selected version on the right. See [6. Launcher Bar](6.-Launcher-Bar).
+- **Launcher bar** at the bottom: the status line on the left and the **Launch** button for the selected version on the right. See [6. Launcher Bar](06.-Launcher-Bar).
 
 ## Blenderbase can:
 
