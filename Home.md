@@ -19,7 +19,7 @@ This database stores data, such as:
 - Downloadable portable Blender version metadata, which is webscraped from publically accesible Blender Foundation online resources and mirror websites.
 
 ## Blenderbase can:
-- Support `Windows 10/11` (x64),
+- Run on `Windows 10/11` (x64), `macOS` (Apple Silicon) and `Linux` (x64),
 - `Auto update` to new versions of the app, when they are published,
 - Manage up to `3` modifiable Blender parent installation directories, that hold installed Blender version source file directories,
 - Locally register installed Blender versions, their addons, recently used .blend files and the most recently published downloadable Blender versions,
@@ -30,7 +30,8 @@ This database stores data, such as:
 - Install any community addons via a `.zip` or a `.py`,
 - Semantic link addon directories (meant for easier addon development), when Blenderbase is launched `as admin`,
 - Uninstall any community addon or delete the semantic link, if there is one,
-- Open recently saved .blend files in any selected Blender version (provided the specific Blender version works for the .blend file).
+- Open recently saved .blend files in any selected Blender version (provided the specific Blender version works for the .blend file),
+- Share your Blender setup across other computers (Blender versions and, per series, preferences, theme, keymap and addons) over the local network, with a transfer code, through a sync folder or as a setup file; see [10. Sync](10.-Sync).
 
 ## Notice
 
