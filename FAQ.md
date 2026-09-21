@@ -1,5 +1,3 @@
-# FAQ
-
 ## Where can I get help or request a feature?
 Join the [Discord](https://discord.com/invite/4pseCn9pys) and post in any `blenderbase` channel, or open an issue on the [repository](https://github.com/PhysicalAddons/blenderbase-public/issues).
 
