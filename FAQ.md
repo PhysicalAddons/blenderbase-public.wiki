@@ -1,46 +1,40 @@
-## Where can I contact Developers for Support or Feature Requests?
-- Join our [Discord](https://discord.com/invite/4pseCn9pys) and post your message in any of the `blenderbase` related channels, or visit our [Website](https://www.physicaladdons.com/psa/) and see the contacts list.
+# FAQ
 
-## Why Don't I See Any Blender Versions?
-- There can be several reasons for this:
-  - You haven't selected any Blender installation parent directories in the settings tab that could contain Blender versions, or the selected directories are restricted (READ-ONLY, NOT WRITEABLE, or non-existent).
-  - The directories are correct but do not contain any installed Blender versions, i.e., directories with `blender-launcher.exe` and `blender.exe` executables.
+## Where can I get help or request a feature?
+Join the [Discord](https://discord.com/invite/4pseCn9pys) and post in any `blenderbase` channel, or open an issue on the [repository](https://github.com/PhysicalAddons/blenderbase-public/issues).
 
-If neither point applies, try refreshing the database and checking again.
+## Is there a refresh button?
+Not any more. Installed versions are rescanned when the window comes to the front, and a version's addons are re-read after you launched it from Blenderbase. **Rescan installed versions** and **Re-read addons from Blender** are in the right-click menus of the two lists when you want it now.
 
-## Why Does Database Refreshing/Registration Take So Long?
-- The Blenderbase database is created by scraping the file system (for recently used .blend files) and scraping data from Blender executables (using Python code and BPY to scrape Blender version metadata and add-on metadata). When refreshing the database, both tasks are performed. Scraping Blender data is the slowest of the two, because it requires running the Blender versions in the background to register their data. The algorithm has an O(n) time complexity, where n is the number of locally installed Blender versions. You should refresh the database, if:
-  - The data shown is incomplete or corrupted.
-  - The data is incorrect based on the currently installed Blender versions.
-  - You have used Blender outside of Blenderbase, meaning the database may not have the most up-to-date data.
+## Does Blenderbase send anything anywhere?
+Nothing, unless you ask for it. The only network requests are the Blender Foundation download pages, the downloads themselves, the update check on GitHub Releases, and, when you send a transfer code from the Sync view, the encrypted setup going to and from the relay. See [10. Sync](10.-Sync#what-leaves-your-computer).
 
-## Why Can't I Delete Official Add-ons?
-- We do not support or allow the deletion of official add-ons since they come prepackaged with Blender versions. This policy might change for portable Blender versions, but it isn't a highly requested feature.
+## Why can I not delete core addons?
+They ship inside Blender itself. Disable them instead.
 
-## Why Do I Get a `User Access Control` Notification When Uninstalling an `.msi` Installed Blender Version? Is This Normal?
-- Yes, it is normal! When uninstalling an `.msi` installed Blender version, we access the OS registry to retrieve the Blender version's installer wizard or installation setup window. You can cancel, repair, or remove the Blender version, and Blenderbase will reflect the changes.
+## Why does deleting an installed Blender version ask for permission?
+A version installed with Blender's own installer is handed to that installer to uninstall, and Windows asks through User Account Control. Portable builds are removed without a prompt.
 
-## Why Did a .blend File Fail to Open or Crash When Launched from Blender Series `x.y` in Blender Version `z.m.n`?
-- Blender versions and .blend files do not always work together, especially if the .blend file was created in a version far removed from the version in which you want to launch it. This can lead to incompatibility and crashing. Blenderbase does not check this itself and relies on Blender executables to discern compatibility.
+## Does an update reset my data?
+No. The database moves along with each version. Only a damaged database is set aside, and it is rebuilt from your folders.
 
-## Why Did My Database Reset After Updating to a New Blenderbase Version?
-- Currently, the database is reset whenever Blenderbase is updated because we can't predict when the database structure will change. The database is simple, so it seems okey to simply delete it when installing a new Blenderbase version. This might change as the database solution is refined.
+## Why did a `.blend` file fail to open in the version I chose?
+Blender decides whether it can read a file. A file saved in a newer version may not open in an older one; the series heading in Recent Files says which version wrote it.
 
-## Why Didn't My Blender Download Finish?
-- Several reasons could cause this:
-  - A bug in the dependencies used to facilitate the download of Blender versions (please contact the development team immediately).
-  - The endpoints from which the Blender version is being downloaded might have been deleted during your download, likely freezing the download process.
-  - The Blender Foundation's online resources might be experiencing heavy traffic or could be down, leading to no download.
-  - The Blender Foundation's online resources might have changed their layout, which could break the Blenderbase web scraping and downloadable Blender version retrieval code.
+## Why does Symlink Addon need administrator rights on Windows?
+Windows allows symbolic links to administrators, or to everyone when Developer Mode is on. Blenderbase asks for the rights when it needs them.
 
-## Why Do I Have to Run Blenderbase as Admin to Create a Symbolic Link for an Add-on?
-- Symbolic link creation is only allowed for admin users, because of OS restrictions. To create one, you need to run Blenderbase as an admin or create it yourself via PowerShell or CMD scripts. Blenderbase will recognize the add-on the same way as an installed one.
+## Can I keep Blender versions in more than one folder?
+Yes. Add every folder under **Settings › Locations**; the starred one is where downloads go.
 
-## Why Don't I See Any Community Add-ons in the Add-on Table?
-- You likely do not have any community add-ons installed. Try installing them via the add-on table, and see if they appear.
+## Can two versions with the same number be installed?
+Yes, for instance a daily build and the release of the same version. The tag and the build details tell them apart.
 
-## Why Does Add-on Installation Take a While to Finish?
-- This is because the data for the affected Blender versions is already being refreshed. This can be improved and bypassed in the code but hasn't been implemented yet due to time constraints. Improved code would register the data for one of the affected Blender versions, then use its registered data to update the rest of the Blender versions.
+## Where does Blenderbase keep its data?
+In the app's data folder: `%APPDATA%\com.physicaladdons.blenderbase` on Windows, `~/Library/Application Support/com.physicaladdons.blenderbase` on macOS, `~/.local/share/com.physicaladdons.blenderbase` on Linux. Blender's own preferences and addons stay in Blender's user folder.
 
-## Why Is the Taskbar Icon Blank When Opening a New Blender Instance on Windows?
-- This is common and most likely related to how the OS handles opening programs. It should not pose any issues for using Blender or indicate any issues with that specific Blender version.
+## How do I move my setup to another computer?
+Open Sync from the arrows button in the title bar. Over the local network with a PIN, with a transfer code, through a sync folder in a cloud drive, or as a setup file. See [10. Sync](10.-Sync).
+
+## Why is the taskbar icon blank when Blender starts?
+That is how Windows handles a program started by another one; Blender runs normally.

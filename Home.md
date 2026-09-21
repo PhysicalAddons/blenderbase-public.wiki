@@ -1,47 +1,47 @@
-# Blenderbase 
+# Blenderbase
 
-[Download](https://github.com/PhysicalAddons/blenderbase-public/releases) | [Documentation](https://github.com/PhysicalAddons/blenderbase-public/wiki) | [Get Help](https://discord.com/invite/4pseCn9pys)
+[Download](https://github.com/PhysicalAddons/blenderbase-public/releases/latest) | [Changelog](https://github.com/PhysicalAddons/blenderbase-public/blob/main/CHANGELOG.md) | [Get Help](https://discord.com/invite/4pseCn9pys)
 
-Blenderbase is a free utility app for Blender 3D (supporting versions `3.0.0.+`) that manages installed Blender versions, community and official addons and blend files. It was first developed as an internal tool for the `Physical Addons` team for addon development, but has been proven to be useful for general Blender use as well.
+Blenderbase is a free desktop app that manages your Blender installations, their addons and your recent `.blend` files from one window. Install any stable, LTS, daily or patch build of Blender, switch between versions, enable or disable addons without opening Blender, launch the right version for the right file, and share your whole Blender setup with your other computers. It was first built as an internal tool for the [Physical Addons](https://www.physicaladdons.com) team and has proven useful for everyday Blender work as well.
 
-![image](https://github.com/PhysicalAddons/blenderbase-public/assets/60788469/c8ddb72a-3b2b-4260-aef7-3644fa3821d1)
+![Blenderbase](images/main-view.png)
 
-It was inspired by similar apps, such as `Blender launcher` and owes its success to all forerunners, who, like Blenderbase, tried to improve the user experience for Blender. It was built using the `Tauri framework`, which uses the `Rust` programming language, making the app fast and reliable as well as lightweight. For specialized tasks inside of a Blender instance, `Python` and `BPY` are used.
+Blenderbase runs on **Windows 10/11** (x64), **macOS** (Apple Silicon) and **Linux** (x64). It is built with the Tauri framework: a Rust backend and a small web front end, so the app is fast, lightweight and native on every platform. For work inside a Blender instance it drives Blender headlessly through Python and `bpy`; nothing has to be open.
 
-Blenderbase improves upon apps like `Blender launcher`, by providing a faster downloadable Blender version webscraping, as well as limiting the footprint on Blender Foundations bandwidth, by only scraping versions starting from `3.1.0.+`, and ingoring older versions. It also allows the integration of already installed Blender versions (starting from `3.0.0.` versions), meaning you can manage already installed Blender versions through Blenderbase, whereas Blender launcher was built to only manage Blender versions downloaded through it. Blenderbase also allows accessing locally saved .blend files and launching them via any Blender version (as long as the Blender version and .blend file are compatible), as well as many other features.
+The name comes from `Blender` + `database`: the app keeps a local SQLite database with the metadata it needs, and everything in it can be rebuilt from your disk.
 
-The goal for Blenderbase is to function as an external manager for all things Blender. The name comes from the combination of words `Blender` and `database` - `Blenderbase`. The app functions as an interface to a locally generated database, that hosts data about locally installed Blender versions.
+## The window
 
-This database stores data, such as:
-- Blender version metadata, allowing you to decern which specific Blender version you want to launch,
-- Community and official addon metadata, allowing you to also easily install/delete, and enable/disable them outside of a launched `Blender` instance,
-- Recently used .blend files file paths, allowing easy access to your project files, as well as a way to launch them in any Blender version of your choosing,
-- Downloadable portable Blender version metadata, which is webscraped from publically accesible Blender Foundation online resources and mirror websites.
+- **Left column, Blender**: every installed Blender version, with the **Install Blender** band above the list. See [5. Installed Blender Tab](5.-Installed-Blender-Tab) and [7. Downloadable Blender Tab](7.-Downloadable-Blender-Tab).
+- **Middle column**: the addons of the selected version, or one of the views that take its place: Install Blender, Settings, Sync, What to share and Restore setup. See [4. Add‐ons Tab](4.-Add‐ons-Tab), [3. Settings Tab](3.-Settings-Tab) and [10. Sync](10.-Sync).
+- **Right column, Recent Files**: the `.blend` files recently opened in each Blender version, shown or hidden with the **Recent Files** block. See [8. Recent Files Panel](8.-Recent-Files-Panel).
+- **Title bar**: Home, Sync (arrows), Settings (gear) and the Discord community.
+- **Launcher bar** at the bottom: the status line on the left and the **Launch** button for the selected version on the right. See [6. Launcher Bar](6.-Launcher-Bar).
 
 ## Blenderbase can:
+
 - Run on `Windows 10/11` (x64), `macOS` (Apple Silicon) and `Linux` (x64),
-- `Auto update` to new versions of the app, when they are published,
-- Manage up to `3` modifiable Blender parent installation directories, that hold installed Blender version source file directories,
-- Locally register installed Blender versions, their addons, recently used .blend files and the most recently published downloadable Blender versions,
-- Download and install portable Blender versions from publicly accessible Blender Fouddtion online resources (`Stable` and `LTS` versions are currently taken from the European mirror website, `Daily` and `Patch` versions are taken from the main Blender Foundation website)
-- Uninstall both portable and .msi installed Blender versions (for `Windows 10/11`),
-- Launch any registered Blender version through Blenderbase, enabling/disabling its addons, which are registered in the Blenderbase database,
-- Enable/disable addons outside of a Blender instance, saving the changes in the Blenderbase databse,
-- Install any community addons via a `.zip` or a `.py`,
-- Semantic link addon directories (meant for easier addon development), when Blenderbase is launched `as admin`,
-- Uninstall any community addon or delete the semantic link, if there is one,
-- Open recently saved .blend files in any selected Blender version (provided the specific Blender version works for the .blend file),
-- Share your Blender setup across other computers (Blender versions and, per series, preferences, theme, keymap and addons) over the local network, with a transfer code, through a sync folder or as a setup file; see [10. Sync](10.-Sync).
+- Update itself: it checks GitHub Releases on launch and offers new versions,
+- Register Blender versions you already have (`3.0` and newer) from any number of folders, including the Blender Foundation folder and app bundles on macOS,
+- Download and install portable Blender versions from the Blender Foundation: `Stable` and `LTS` releases, `Daily` and `Patch` builds, with search; every archive is checked against its published SHA-256 before it is unpacked,
+- Mark one version as the default, delete versions, and open a version's folder from the right-click menu,
+- Launch any version, optionally with its console visible for Python output and script errors,
+- List the addons and extensions of a version with their version, type and enabled state, enable or disable them outside Blender, install them from a `.zip` or a `.py`, link a development folder in place (symlink), delete them, and open their folder,
+- List recently opened `.blend` files by Blender version and open any of them in any installed version that can read it,
+- Share your Blender setup (Blender versions and, per series, preferences, theme, keymap and addons) across other computers over the local network, with a transfer code, through a sync folder or as a setup file; see [10. Sync](10.-Sync),
+- Keep its lists current on its own: installed versions are rescanned when the window comes to the front, and a version's addons are re-read after you launched it from Blenderbase,
+- Recover from a damaged database: the file is set aside and a fresh one is created, and installed versions are found again by rescanning.
 
 ## Notice
 
-`Blenderbase` is the property of `Physical Addons` and has no legal binding to `Blender Foundation`, unless further specified. Currently there exists no formal agreement between `Physical Addons` and `Blender Foundation` regarding the use of their online resources, but all `Blender Foundation` resources are used in good faith and with the utmost care, so as to not strain, slow down or misuse `Blender Foundation` online resources, those being the `official` and `mirror` download pages, hosting the `Stable`, `LTS`, `Daily` and `Patch` Blender version releases.
+Blenderbase is the property of Physical Software SIA (Physical Addons) and has no legal binding to the Blender Foundation, unless further specified. There is no formal agreement between Physical Addons and the Blender Foundation regarding the use of their online resources; all Blender Foundation resources are used in good faith and with care, so as not to strain, slow down or misuse them.
 
-Since v1.0.28, Blenderbase scrapes downloadable portable Blender versions from:
-- https://ftp.nluug.nl/pub/graphics/blender/release/
+Downloadable Blender versions are read from:
+
+- https://ftp.nluug.nl/pub/graphics/blender/release/ (Stable and LTS, the European mirror)
 - https://builder.blender.org/download/daily/
 - https://builder.blender.org/download/patch/
 
-**Note:** **_The EU mirror was chosen to currently be the only LTS and Stable version source, because the apps developers are based in the EU region._**
+Only versions from `3.1` onwards are listed, to keep the load on Blender Foundation servers small. The list is read with a light touch: one small index request tells which series changed, only those are read again, and the result is kept on disk between runs.
 
-Blenderbase is currently free (closed source) and is allowed to be used in any projects involving Blender use, addon development or Blender project management wheter for hobby, educational or commercial reasons. 
+Blenderbase is free and may be used in any project involving Blender, addon development or Blender project management, whether for hobby, educational or commercial reasons.
