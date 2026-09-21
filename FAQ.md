@@ -1,6 +1,9 @@
 ## Where can I get help or request a feature?
 Join the [Discord](https://discord.com/invite/4pseCn9pys) and post in any `blenderbase` channel, or open an issue on the [repository](https://github.com/PhysicalAddons/blenderbase-public/issues).
 
+## Why did a fresh install not find my Blender?
+The first start looks in the usual folders: Program Files and Steam on Windows, Applications on macOS, `/opt`, snap and Flatpak on Linux. Blender kept anywhere else is added under **Settings › Locations** with **Add location**, and **Find installed Blender versions** there runs the sweep again. Versions older than `3.0` are not registered.
+
 ## Is there a refresh button?
 Not any more. Installed versions are rescanned when the window comes to the front, and a version's addons are re-read after you launched it from Blenderbase. **Rescan installed versions** and **Re-read addons from Blender** are in the right-click menus of the two lists when you want it now.
 
