@@ -4,7 +4,7 @@
 
 Blenderbase is a free desktop app that manages your Blender installations, their addons and your recent `.blend` files from one window. Install any stable, LTS, daily or patch build of Blender, switch between versions, enable or disable addons without opening Blender, launch the right version for the right file, and share your whole Blender setup with your other computers. It was first built as an internal tool for the [Physical Addons](https://www.physicaladdons.com) team and has proven useful for everyday Blender work as well.
 
-![Blenderbase](images/main-view.png)
+![Blenderbase](images/ui.png)
 
 Blenderbase runs on **Windows 10/11** (x64), **macOS** (Apple Silicon) and **Linux** (x64). It is built with the Tauri framework: a Rust backend and a small web front end, so the app is fast, lightweight and native on every platform. For work inside a Blender instance it drives Blender headlessly through Python and `bpy`; nothing has to be open.
 
