@@ -13,9 +13,9 @@ The name comes from `Blender` + `database`: the app keeps a local SQLite databas
 ## The window
 
 - **Left column, Blender**: every installed Blender version, with the **Install Blender** band above the list. See [5. Installed Blender Tab](05.-Installed-Blender-Tab) and [7. Downloadable Blender Tab](07.-Downloadable-Blender-Tab).
-- **Middle column**: the addons of the selected version, or one of the views that take its place: Install Blender, Settings, Sync, What to share and Restore setup. Each has **Back to Addons** at the top right, and a click on the dimmed Blender list returns as well. See [4. Add‐ons Tab](04.-Add‐ons-Tab), [3. Settings Tab](03.-Settings-Tab) and [9. Sync](09.-Sync).
+- **Middle column**: the addons of the selected version, or one of the views that take its place: Install Blender, Settings, Sync, Stats, What to share and Restore setup. Each has **Back to Addons** at the top right, and a click on the dimmed Blender list returns as well. See [4. Add‐ons Tab](04.-Add‐ons-Tab), [3. Settings Tab](03.-Settings-Tab), [9. Sync](09.-Sync) and [11. Stats](11.-Stats).
 - **Right column, Recent Files**: the `.blend` files recently opened in each Blender version, shown or hidden with the **Recent Files** block. See [8. Recent Files Panel](08.-Recent-Files-Panel).
-- **Title bar**: Home, Sync (arrows), Settings (gear) and the Discord community.
+- **Title bar**: Home, Sync (arrows), Stats (trophy), Settings (gear) and the Discord community.
 - **Launcher bar** at the bottom: the status line on the left and the **Launch** button for the selected version on the right. See [6. Launcher Bar](06.-Launcher-Bar).
 
 ## Blenderbase can:
@@ -29,6 +29,7 @@ The name comes from `Blender` + `database`: the app keeps a local SQLite databas
 - List the addons and extensions of a version with their version, type and enabled state, enable or disable them outside Blender, install them from a `.zip` or a `.py`, link a development folder in place (symlink), delete them, and open their folder,
 - List recently opened `.blend` files by Blender version and open any of them in any installed version that can read it,
 - Share your Blender setup (Blender versions and, per series, preferences, theme, keymap and addons) across other computers over the local network, with a transfer code, through a sync folder or as a setup file; see [9. Sync](09.-Sync),
+- Count the time you spend in each Blender version, what you do there, and turn the numbers into achievements, all on your own computer; see [11. Stats](11.-Stats),
 - Keep its lists current on its own: installed versions are rescanned when the window comes to the front, and a version's addons are re-read after you launched it from Blenderbase,
 - Recover from a damaged database: the file is set aside and a fresh one is created, and installed versions are found again by rescanning.
 
